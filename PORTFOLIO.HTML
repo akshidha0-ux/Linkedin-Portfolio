@@ -1,0 +1,175 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Akshidha S | Portfolio</title>
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+<style>
+*{margin:0;padding:0;box-sizing:border-box;font-family:'Poppins',sans-serif}
+body{
+  background:linear-gradient(270deg,#0f0c29,#302b63,#24243e);
+  background-size:600% 600%;
+  animation:bgMove 10s ease infinite;
+  color:#fff;
+  overflow-x:hidden;
+}
+@keyframes bgMove{
+  0%{background-position:0% 50%}
+  50%{background-position:100% 50%}
+  100%{background-position:0% 50%}
+}
+header{
+  height:100vh;
+  display:flex;
+  flex-direction:column;
+  justify-content:center;
+  align-items:center;
+  text-align:center;
+}
+h1{
+  font-size:3.5rem;
+  background:linear-gradient(90deg,#38bdf8,#f472b6);
+  -webkit-background-clip:text;
+  color:transparent;
+}
+.typing{
+  border-right:2px solid #fff;
+  white-space:nowrap;
+  overflow:hidden;
+  width:0;
+  animation:typing 4s steps(40,end) forwards, blink 0.7s infinite;
+}
+@keyframes typing{from{width:0}to{width:100%}}
+@keyframes blink{50%{border-color:transparent}}
+.tagline{margin-top:15px;color:#cbd5f5}
+.btn{
+  margin-top:20px;
+  padding:12px 25px;
+  background:linear-gradient(45deg,#38bdf8,#f472b6);
+  border:none;
+  border-radius:30px;
+  cursor:pointer;
+  color:#000;
+  font-weight:600;
+  transition:0.3s;
+}
+.btn:hover{transform:scale(1.1)}
+section{padding:80px 10%}
+.title{text-align:center;font-size:2.2rem;margin-bottom:40px}
+.card{
+  background:rgba(255,255,255,0.05);
+  backdrop-filter:blur(15px);
+  padding:25px;
+  border-radius:20px;
+  margin:20px 0;
+  transition:0.4s;
+}
+.card:hover{
+  transform:translateY(-10px) scale(1.02);
+  box-shadow:0 20px 40px rgba(0,0,0,0.6);
+}
+.skills span{
+  display:inline-block;
+  padding:8px 14px;
+  margin:6px;
+  border-radius:20px;
+  background:linear-gradient(45deg,#38bdf8,#f472b6);
+  color:#000;
+  font-size:13px;
+}
+.grid{
+  display:grid;
+  grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+  gap:20px;
+}
+.cert{
+  font-size:14px;
+  margin:5px 0;
+  color:#e0e7ff;
+}
+footer{text-align:center;padding:30px;background:#020617}
+</style>
+</head>
+<body>
+
+<header>
+<h1>Akshidha S</h1>
+<p class="typing">Aspiring Software Engineer | AI & Web Enthusiast 🚀</p>
+<p class="tagline">Highly enthusiastic learner who loves building and exploring tech</p>
+<button class="btn" onclick="scrollToSection()">Explore ↓</button>
+</header>
+
+<section id="about">
+<h2 class="title">About Me</h2>
+<div class="card">
+<p>I am a 1st year Electronics and Communication Engineering student at RMK Engineering College. Passionate about software development, AI, and web technologies. I love participating in hackathons, internships, and building innovative solutions.</p>
+</div>
+</section>
+
+<section>
+<h2 class="title">Skills</h2>
+<div class="card skills">
+<span>HTML</span><span>CSS</span><span>JavaScript</span>
+<span>Python</span><span>Java</span><span>C++</span>
+<span>DSA</span><span>AI</span><span>Web Dev</span>
+</div>
+</section>
+
+<section>
+<h2 class="title">Projects</h2>
+<div class="grid">
+<div class="card">
+<h3>AI Deepfake Detection</h3>
+<p>Detects fake media using ML and facial inconsistencies.</p>
+</div>
+<div class="card">
+<h3>Portfolio Website</h3>
+<p>Modern responsive portfolio with animations.</p>
+</div>
+</div>
+</section>
+
+<section>
+<h2 class="title">Certifications & Badges</h2>
+<div class="card">
+<p class="cert">Agile Software Engineering - Infosys</p>
+<p class="cert">AI for Beginners - HP Life</p>
+<p class="cert">SQL Basic & Intermediate - HackerRank</p>
+<p class="cert">Generative AI - Microsoft</p>
+<p class="cert">Cybersecurity - HP Life</p>
+<p class="cert">VLSI - NIELIT</p>
+<p class="cert">Google Gemini Certified Student</p>
+<p class="cert">ThingQbator HTML CSS</p>
+</div>
+</section>
+
+<section>
+<h2 class="title">Achievements</h2>
+<div class="card">
+<p>🏆 Participated in AI Bootcamp Competition (Deepfake Detection)</p>
+<p>💼 Internships: CodeAlpha, CodSoft, Oasis Infobyte, Cognifyz</p>
+</div>
+</section>
+
+<section>
+<h2 class="title">Contact</h2>
+<div class="card">
+<p>Email: akshidha0@gmail.com</p>
+<p>LinkedIn: linkedin.com/in/akshidha-s-65b803383</p>
+<p>GitHub: github.com/akshidha0-ux</p>
+</div>
+</section>
+
+<footer>
+<p>© 2026 Akshidha S 🚀</p>
+</footer>
+
+<script>
+function scrollToSection(){
+  window.scrollTo({top:window.innerHeight,behavior:'smooth'});
+}
+</script>
+
+</body>
+</html>
